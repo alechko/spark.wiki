@@ -1,4 +1,4 @@
-# Spark for Hangasha
+# Hangasha - mini CRM
 
 The basic idea is to help team **Hangasha (team)** manage their relationship with **Mungashim (users)**.
 
